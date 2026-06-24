@@ -1,0 +1,20 @@
+[package]
+name = "slurmui"
+version = "0.1.0"
+edition = "2021"
+description = "A friendly terminal UI for the Slurm workload manager"
+
+[[bin]]
+name = "slurmui"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+tempfile = "3"
